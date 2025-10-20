@@ -1,0 +1,20 @@
+{
+    "name": "luizeduardo/lista-tarefas",
+    "description": "uma lista de tarefas pessoal para testar abilidades com back-end,front-end e banco de dados",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "Luizeduardo\\ListaTarefas\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Luiz Eduardo",
+            "email": "luizleitefe@gmail.com"
+        }
+    ],
+    "require": {
+        "twig/twig": "^3.21",
+        "coffeecode/router": "^2.0"
+    }
+}
