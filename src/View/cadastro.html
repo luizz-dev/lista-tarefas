@@ -4,14 +4,15 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cadastro</title>
-  <link rel="stylesheet" href="css/cadasElogin.css">
+  <title>{{title}}</title>
+  <link rel="stylesheet" href="/lista-tarefas/src/View/css/cadasElogin.css">
+
 </head>
 
 <body>
-  <form action="/cadastro.html">
-    <button type="button" class="login" onclick="window.location.href='/login.html'">Login</button>
-
+  <form action="http://localhost/lista-tarefas/cadastro" method="POST">
+    <button type="button" class="login" onclick="window.location.href='/lista-tarefas/login'">Login</button>
+    <!-- sem o login.html pq o php nao esta aceitando -->
     <label for="nome">Nome</label>
     <input type="text" name="nome" id="nome" required>
 

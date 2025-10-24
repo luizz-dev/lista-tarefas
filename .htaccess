@@ -1,9 +1,10 @@
-# .htaccess
-RewriteEngine On
-Options All -Indexes 
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /lista-tarefas/
 
-# ROUTER URL Rewrite
-# As linhas abaixo são as únicas que o roteador precisa
-RewriteCond %{SCRIPT_FILENAME} !-f
-RewriteCond %{SCRIPT_FILENAME} !-d
-RewriteRule ^(.*)$ index.php?route=/$1 [L,QSA]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+
+    RewriteRule ^(.*)$ index.php [QSA,L]
+
+</IfModule>
